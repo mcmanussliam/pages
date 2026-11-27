@@ -28,6 +28,8 @@ hackathons:
     description: Runner-up in freetobook's challenge with a geography 404 game.
 
 profiles:
+  - title: Source
+    url: https://github.com/mcmanussliam/pages
   - title: GitHub
     url: https://github.com/mcmanussliam
   - title: LinkedIn
