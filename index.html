@@ -22,7 +22,7 @@ home: true
     {% for post in site.posts %}
     <li>
       <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-      {% if post.draft %}<span class="entry-description">Draft</span>{% endif %}
+      <span class="entry-description">{{ post.description }}</span>
     </li>
     {% endfor %}
   </ul>
