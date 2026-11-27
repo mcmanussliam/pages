@@ -1,6 +1,6 @@
 work: Software Engineer at VeryConnect
 education: Software Engineering BSc (Hons) at the University of Glasgow
-intro: I make small tools, some of them live here.
+intro: I make things, some of them are here.
 
 projects:
   - title: Obsidian Actions
@@ -15,6 +15,9 @@ projects:
   - title: Claude Plugin Rules
     url: https://github.com/mcmanussliam/claude-plugin-rules
     description: Load project-specific rules from Claude Code plugins.
+  - title: The Pilkington Collection
+    url: https://open.spotify.com/show/55KaHSy7BiPcUabM5J2zsR
+    description: An archive of shows involving Karl, Ricky and Steve.
 
 hackathons:
   - title: DYHTG 2026
@@ -22,7 +25,7 @@ hackathons:
     description: A two-button game for the JPMorganChase challenge.
   - title: DYHTG 2025
     url: https://github.com/mcmanussliam/dyhtg-2025
-    description: Runner-up in freetobook’s challenge with a geography 404 game.
+    description: Runner-up in freetobook's challenge with a geography 404 game.
 
 profiles:
   - title: GitHub
